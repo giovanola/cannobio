@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29T07:04:02.849042+00:00",
+  "updated": "2026-11-29T16:10:13.845310+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 90,
+  "total_incidents": 86,
   "tunnel_incidents": 1,
   "tunnel": {
     "status": "critical",
@@ -13,11 +13,12 @@
       "text": "Strecke gesperrt Ursache: Wintersperre | Libéré: H2 Airolo <-> Göschenen Col Col du St-Gothard Situation: fermé Raison: fermeture hivernale | Approvat"
     },
     "south": {
-      "severity": "critical",
-      "delay_min": null,
+      "severity": "medium",
+      "delay_min": 10,
       "queue_m": null,
       "wait_min": null,
-      "text": "Strecke gesperrt Ursache: Wintersperre | Libéré: H2 Airolo <-> Göschenen Col Col du St-Gothard Situation: fermé Raison: fermeture hivernale | Approvat"
+      "text": "Strecke gesperrt Ursache: Wintersperre | Libéré: H2 Airolo <-> Göschenen Col Col du St-Gothard Situation: fermé Raison: fermeture hivernale | Approvat",
+      "queue_km": 1.0
     }
   },
   "incidents_north": [
@@ -53,9 +54,9 @@
     },
     {
       "road": "A2",
-      "description": "Strecke gesperrt Ursache: Unfall Verkehrsführung: Fahrstreifen gesperrt | Libéré: Figino, Lugano <-> Morcote  Situation: fermé Raison: accident Gestion du trafic: voie fermée | Approvato: Figino, Luga",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Egerkingen et Echangeur Echangeur de Härkingen Situation: trafic en accordéon Raison: surcharge",
       "direction": "both",
-      "severity": "critical",
+      "severity": "high",
       "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
@@ -63,47 +64,7 @@
     },
     {
       "road": "A2",
-      "description": "((TIC/LaneClosed : 4010-446/374))laneClosures | Morcote | Figino, Lugano",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Militärkolonnen (ab 29.11.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Militärkolonnen (ab 29.11.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Tiere auf der Fahrbahn Verkehrsführung: temporäre Tunnelsperrungen | Révoqué: A2 Chiasso <-> St-Gothard entre Tunnel Tunnel du Dosso di Taverne et Tunnel Tunnel de la Coll",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug Verkehrsführung: rechter Fahrstreifen blockiert | Libéré: A2 Lucerne -> Bâle Tunnel Tunnel du Belchen Situation: trafic perturbé Raison: véhicule en panne G",
+      "description": "Verkehrsbehinderung Ursache: Gegenstände auf der Fahrbahn Verkehrsführung: rechter Fahrstreifen blockiert | Révoqué: A2 St-Gothard -> Chiasso entre Tunnel Tunnel de S. Nicolao et Parking Mendrisio Sit",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
@@ -878,16 +839,6 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.2,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "((TIC/Accident : 3027-275/244))accident | Morcote | Figino, Lugano",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
@@ -945,9 +896,19 @@
     },
     {
       "road": "A2",
-      "description": "Strecke gesperrt Ursache: Unfall Verkehrsführung: Fahrstreifen gesperrt | Libéré: Figino, Lugano <-> Morcote  Situation: fermé Raison: accident Gestion du trafic: voie fermée | Approvato: Figino, Luga",
+      "description": "Stau Länge [km] 1.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 10 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": 10,
+      "queue_km": 1.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Egerkingen et Echangeur Echangeur de Härkingen Situation: trafic en accordéon Raison: surcharge",
       "direction": "both",
-      "severity": "critical",
+      "severity": "high",
       "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
@@ -955,47 +916,7 @@
     },
     {
       "road": "A2",
-      "description": "((TIC/LaneClosed : 4010-446/374))laneClosures | Morcote | Figino, Lugano",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Militärkolonnen (ab 29.11.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Militärkolonnen (ab 29.11.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Tiere auf der Fahrbahn Verkehrsführung: temporäre Tunnelsperrungen | Révoqué: A2 Chiasso <-> St-Gothard entre Tunnel Tunnel du Dosso di Taverne et Tunnel Tunnel de la Coll",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug Verkehrsführung: rechter Fahrstreifen blockiert | Libéré: A2 Lucerne -> Bâle Tunnel Tunnel du Belchen Situation: trafic perturbé Raison: véhicule en panne G",
+      "description": "Verkehrsbehinderung Ursache: Gegenstände auf der Fahrbahn Verkehrsführung: rechter Fahrstreifen blockiert | Révoqué: A2 St-Gothard -> Chiasso entre Tunnel Tunnel de S. Nicolao et Parking Mendrisio Sit",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
@@ -1772,16 +1693,6 @@
       "queue_km": 1.0,
       "is_tunnel": false,
       "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "((TIC/Accident : 3027-275/244))accident | Morcote | Figino, Lugano",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
     }
   ],
   "incidents_all": [
@@ -1837,9 +1748,19 @@
     },
     {
       "road": "A2",
-      "description": "Strecke gesperrt Ursache: Unfall Verkehrsführung: Fahrstreifen gesperrt | Libéré: Figino, Lugano <-> Morcote  Situation: fermé Raison: accident Gestion du trafic: voie fermée | Approvato: Figino, Luga",
+      "description": "Stau Länge [km] 1.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 10 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": 10,
+      "queue_km": 1.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Egerkingen et Echangeur Echangeur de Härkingen Situation: trafic en accordéon Raison: surcharge",
       "direction": "both",
-      "severity": "critical",
+      "severity": "high",
       "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
@@ -1847,47 +1768,7 @@
     },
     {
       "road": "A2",
-      "description": "((TIC/LaneClosed : 4010-446/374))laneClosures | Morcote | Figino, Lugano",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Militärkolonnen (ab 29.11.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Militärkolonnen (ab 29.11.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Tiere auf der Fahrbahn Verkehrsführung: temporäre Tunnelsperrungen | Révoqué: A2 Chiasso <-> St-Gothard entre Tunnel Tunnel du Dosso di Taverne et Tunnel Tunnel de la Coll",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug Verkehrsführung: rechter Fahrstreifen blockiert | Libéré: A2 Lucerne -> Bâle Tunnel Tunnel du Belchen Situation: trafic perturbé Raison: véhicule en panne G",
+      "description": "Verkehrsbehinderung Ursache: Gegenstände auf der Fahrbahn Verkehrsführung: rechter Fahrstreifen blockiert | Révoqué: A2 St-Gothard -> Chiasso entre Tunnel Tunnel de S. Nicolao et Parking Mendrisio Sit",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
@@ -2672,16 +2553,6 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.2,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "((TIC/Accident : 3027-275/244))accident | Morcote | Figino, Lugano",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
