@@ -1,48 +1,28 @@
 {
-  "updated": "2026-12-09T12:28:06.621326+00:00",
+  "updated": "2026-12-10T03:28:51.138281+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 68,
-  "tunnel_incidents": 1,
+  "total_incidents": 59,
+  "tunnel_incidents": 0,
   "tunnel": {
-    "status": "critical",
+    "status": "clear",
     "north": {
-      "severity": "critical",
+      "severity": "clear",
       "delay_min": null,
       "queue_m": null,
       "wait_min": null,
-      "text": "Tunnel gesperrt Ursache: Ausnahmetransport (ab 09.12.2026)"
+      "text": null
     },
     "south": {
-      "severity": "critical",
+      "severity": "clear",
       "delay_min": null,
       "queue_m": null,
       "wait_min": null,
-      "text": "Tunnel gesperrt Ursache: Ausnahmetransport (ab 09.12.2026)"
+      "text": null
     }
   },
   "incidents_north": [
     {
       "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Ausnahmetransport (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Stau für LKW Ursache: Verkehrsüberlastung | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Chiasso-Centro et Parking Aire de dosage Coldrerio Situation: bouchon pour poids lourd Raison: ",
-      "direction": "both",
-      "severity": "high",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 09.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -53,11 +33,21 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
-      "queue_km": 0.4,
+      "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
     },
@@ -83,11 +73,11 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
-      "queue_km": 0.1,
+      "queue_km": 0.5,
       "is_tunnel": false,
       "night_only": false
     },
@@ -98,16 +88,6 @@
       "severity": "medium",
       "delay_min": null,
       "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: wechselseitige Verkehrsführung | Révoqué: Chiasso <-> Cabbio entre Jonction autoroutière Chiasso-Centro et Localité Morbio Inferiore Situation: tra",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -243,26 +223,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 1.4,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung in der Einfahrt (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 15.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -393,16 +353,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.4,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -433,31 +383,11 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.1,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 14.12.2026)",
       "direction": "both",
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.9,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
     },
@@ -563,16 +493,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.5,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 13.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -590,16 +510,6 @@
       "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": true
     },
     {
       "road": "A2",
@@ -693,38 +603,18 @@
     },
     {
       "road": "A2",
-      "description": "alle Parkplätze besetzt für LKW | Révoqué: A13 Coire -> S. Bernardino Jonction autoroutière Rothenbrunnen Situation: toutes les places de parking sont prises pour poids lourd | Revocato: A13 Chur -> S",
+      "description": "Verkehrsbehinderung (ab 09.12.2026)",
       "direction": "both",
       "severity": "info",
       "delay_min": null,
-      "queue_km": null,
+      "queue_km": 1.4,
       "is_tunnel": false,
-      "night_only": false
+      "night_only": true
     }
   ],
   "incidents_south": [
     {
       "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Ausnahmetransport (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Stau für LKW Ursache: Verkehrsüberlastung | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Chiasso-Centro et Parking Aire de dosage Coldrerio Situation: bouchon pour poids lourd Raison: ",
-      "direction": "both",
-      "severity": "high",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 09.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -735,11 +625,21 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
-      "queue_km": 0.4,
+      "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
     },
@@ -765,11 +665,11 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
-      "queue_km": 0.1,
+      "queue_km": 0.5,
       "is_tunnel": false,
       "night_only": false
     },
@@ -780,16 +680,6 @@
       "severity": "medium",
       "delay_min": null,
       "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: wechselseitige Verkehrsführung | Révoqué: Chiasso <-> Cabbio entre Jonction autoroutière Chiasso-Centro et Localité Morbio Inferiore Situation: tra",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -925,26 +815,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 1.4,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung in der Einfahrt (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 15.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -1075,16 +945,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.4,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -1115,31 +975,11 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.1,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 14.12.2026)",
       "direction": "both",
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.9,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
     },
@@ -1245,16 +1085,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.5,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 13.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -1272,16 +1102,6 @@
       "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": true
     },
     {
       "road": "A2",
@@ -1375,38 +1195,18 @@
     },
     {
       "road": "A2",
-      "description": "alle Parkplätze besetzt für LKW | Révoqué: A13 Coire -> S. Bernardino Jonction autoroutière Rothenbrunnen Situation: toutes les places de parking sont prises pour poids lourd | Revocato: A13 Chur -> S",
+      "description": "Verkehrsbehinderung (ab 09.12.2026)",
       "direction": "both",
       "severity": "info",
       "delay_min": null,
-      "queue_km": null,
+      "queue_km": 1.4,
       "is_tunnel": false,
-      "night_only": false
+      "night_only": true
     }
   ],
   "incidents_all": [
     {
       "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Ausnahmetransport (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Stau für LKW Ursache: Verkehrsüberlastung | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Chiasso-Centro et Parking Aire de dosage Coldrerio Situation: bouchon pour poids lourd Raison: ",
-      "direction": "both",
-      "severity": "high",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 09.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -1417,11 +1217,21 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
-      "queue_km": 0.4,
+      "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
     },
@@ -1447,11 +1257,11 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
+      "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
-      "queue_km": 0.1,
+      "queue_km": 0.5,
       "is_tunnel": false,
       "night_only": false
     },
@@ -1462,16 +1272,6 @@
       "severity": "medium",
       "delay_min": null,
       "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: wechselseitige Verkehrsführung | Révoqué: Chiasso <-> Cabbio entre Jonction autoroutière Chiasso-Centro et Localité Morbio Inferiore Situation: tra",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -1607,26 +1407,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 1.4,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung in der Einfahrt (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 15.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -1757,16 +1537,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.4,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 10.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -1797,31 +1567,11 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.1,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 14.12.2026)",
       "direction": "both",
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.9,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
     },
@@ -1927,16 +1677,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 10.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.5,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 13.12.2026)",
       "direction": "both",
       "severity": "info",
@@ -1954,16 +1694,6 @@
       "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 09.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": true
     },
     {
       "road": "A2",
@@ -2057,13 +1787,13 @@
     },
     {
       "road": "A2",
-      "description": "alle Parkplätze besetzt für LKW | Révoqué: A13 Coire -> S. Bernardino Jonction autoroutière Rothenbrunnen Situation: toutes les places de parking sont prises pour poids lourd | Revocato: A13 Chur -> S",
+      "description": "Verkehrsbehinderung (ab 09.12.2026)",
       "direction": "both",
       "severity": "info",
       "delay_min": null,
-      "queue_km": null,
+      "queue_km": 1.4,
       "is_tunnel": false,
-      "night_only": false
+      "night_only": true
     }
   ]
 }
