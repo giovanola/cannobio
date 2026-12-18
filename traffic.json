@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T02:10:36.670771+00:00",
+  "updated": "2026-12-18T08:07:26.271301+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 38,
+  "total_incidents": 44,
   "tunnel_incidents": 0,
   "tunnel": {
     "status": "clear",
@@ -13,8 +13,8 @@
       "text": null
     },
     "south": {
-      "severity": "clear",
-      "delay_min": null,
+      "severity": "medium",
+      "delay_min": 10,
       "queue_m": null,
       "wait_min": null,
       "text": null
@@ -33,23 +33,23 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 10 | Révoqué: A2 Chiasso -> St-Gothard entre Echangeur Echangeur de Mendrisio et Jonction autoroutière Melide/Bissone Situation: bouc",
       "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 1.45,
+      "severity": "high",
+      "delay_min": 10,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 13.12.2026)",
+      "description": "Stau für LKW Ursache: Verkehrsüberlastung | Libéré: A2 St-Gothard -> Chiasso entre Jonction autoroutière Chiasso-Centro et Parking Chiasso-Douane commercial Situation: bouchon pour poids lourd Raison:",
       "direction": "both",
-      "severity": "medium",
+      "severity": "high",
       "delay_min": null,
-      "queue_km": 1.15,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
     },
     {
       "road": "A2",
@@ -63,31 +63,51 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.08.2023)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 0.2,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 17.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
       "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: Fahrstreifen blockiert | Libéré: A13 Bellinzone -> S. Bernardino entre Jonction autoroutière Bellinzone-Nord et Jonction autoroutière San Vittore S",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen Situation: trafic perturbé Raison: véhic",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen Situation: trafic perturbé Raison: véhic",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen, au kilomètre 59.3 Situation: trafic perturbé Raison: ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -193,6 +213,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 1.45,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 07.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -278,6 +308,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 1.3,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.08.2023)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": true
     },
@@ -398,6 +438,26 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.8,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "alle Parkplätze besetzt für LKW | Libéré: A13 Coire -> S. Bernardino Jonction autoroutière Rothenbrunnen Situation: toutes les places de parking sont prises pour poids lourd | Approvato: A13 Chur -> S",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Gefahr Ursache: Gegenstände auf der Fahrbahn | Révoqué: A2 St-Gothard -> Chiasso Tunnel Tunnel de Piumogna Situation: danger Raison: objets sur la chaussée | Revocato: A2 S. Gottardo -> Chiasso Galler",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
@@ -415,23 +475,23 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 10 | Révoqué: A2 Chiasso -> St-Gothard entre Echangeur Echangeur de Mendrisio et Jonction autoroutière Melide/Bissone Situation: bouc",
       "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 1.45,
+      "severity": "high",
+      "delay_min": 10,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 13.12.2026)",
+      "description": "Stau für LKW Ursache: Verkehrsüberlastung | Libéré: A2 St-Gothard -> Chiasso entre Jonction autoroutière Chiasso-Centro et Parking Chiasso-Douane commercial Situation: bouchon pour poids lourd Raison:",
       "direction": "both",
-      "severity": "medium",
+      "severity": "high",
       "delay_min": null,
-      "queue_km": 1.15,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
     },
     {
       "road": "A2",
@@ -445,31 +505,51 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.08.2023)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 0.2,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 17.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
       "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: Fahrstreifen blockiert | Libéré: A13 Bellinzone -> S. Bernardino entre Jonction autoroutière Bellinzone-Nord et Jonction autoroutière San Vittore S",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen Situation: trafic perturbé Raison: véhic",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen Situation: trafic perturbé Raison: véhic",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen, au kilomètre 59.3 Situation: trafic perturbé Raison: ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -575,6 +655,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 1.45,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 07.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -660,6 +750,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 1.3,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.08.2023)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": true
     },
@@ -780,6 +880,26 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.8,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "alle Parkplätze besetzt für LKW | Libéré: A13 Coire -> S. Bernardino Jonction autoroutière Rothenbrunnen Situation: toutes les places de parking sont prises pour poids lourd | Approvato: A13 Chur -> S",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Gefahr Ursache: Gegenstände auf der Fahrbahn | Révoqué: A2 St-Gothard -> Chiasso Tunnel Tunnel de Piumogna Situation: danger Raison: objets sur la chaussée | Revocato: A2 S. Gottardo -> Chiasso Galler",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
@@ -797,23 +917,23 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 10 | Révoqué: A2 Chiasso -> St-Gothard entre Echangeur Echangeur de Mendrisio et Jonction autoroutière Melide/Bissone Situation: bouc",
       "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 1.45,
+      "severity": "high",
+      "delay_min": 10,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 13.12.2026)",
+      "description": "Stau für LKW Ursache: Verkehrsüberlastung | Libéré: A2 St-Gothard -> Chiasso entre Jonction autoroutière Chiasso-Centro et Parking Chiasso-Douane commercial Situation: bouchon pour poids lourd Raison:",
       "direction": "both",
-      "severity": "medium",
+      "severity": "high",
       "delay_min": null,
-      "queue_km": 1.15,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
     },
     {
       "road": "A2",
@@ -827,31 +947,51 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.08.2023)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 0.2,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 17.12.2026)",
       "direction": "both",
       "severity": "medium",
       "delay_min": null,
       "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: Fahrstreifen blockiert | Libéré: A13 Bellinzone -> S. Bernardino entre Jonction autoroutière Bellinzone-Nord et Jonction autoroutière San Vittore S",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen Situation: trafic perturbé Raison: véhic",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen Situation: trafic perturbé Raison: véhic",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Reiden et Jonction autoroutière Dagmersellen, au kilomètre 59.3 Situation: trafic perturbé Raison: ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -957,6 +1097,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 1.45,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 07.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -1042,6 +1192,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 1.3,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.08.2023)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": true
     },
@@ -1162,6 +1322,26 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.8,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "alle Parkplätze besetzt für LKW | Libéré: A13 Coire -> S. Bernardino Jonction autoroutière Rothenbrunnen Situation: toutes les places de parking sont prises pour poids lourd | Approvato: A13 Chur -> S",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Gefahr Ursache: Gegenstände auf der Fahrbahn | Révoqué: A2 St-Gothard -> Chiasso Tunnel Tunnel de Piumogna Situation: danger Raison: objets sur la chaussée | Revocato: A2 S. Gottardo -> Chiasso Galler",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
