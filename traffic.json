@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-17T23:07:58.678001+00:00",
+  "updated": "2026-12-18T02:10:36.670771+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 43,
-  "tunnel_incidents": 1,
+  "total_incidents": 38,
+  "tunnel_incidents": 0,
   "tunnel": {
-    "status": "info",
+    "status": "clear",
     "north": {
-      "severity": "info",
+      "severity": "clear",
       "delay_min": null,
       "queue_m": null,
       "wait_min": null,
-      "text": "Tunnel gesperrt Ursache: Unterhaltsarbeiten (ab 18.12.2026)"
+      "text": null
     },
     "south": {
-      "severity": "info",
+      "severity": "clear",
       "delay_min": null,
       "queue_m": null,
       "wait_min": null,
-      "text": "Tunnel gesperrt Ursache: Unterhaltsarbeiten (ab 18.12.2026)"
+      "text": null
     }
   },
   "incidents_north": [
@@ -26,26 +26,6 @@
       "description": "Strecke gesperrt für LKW Ursache: Schneefall ausgenommen Fahrzeuge mit Allradantrieb | Libéré: A13 Bellinzone <-> Coire entre Jonction autoroutière Thusis-Sud et Echangeur Echangeur de Bellinzone-Nord",
       "direction": "both",
       "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: rechter Fahrstreifen gesperrt | Révoqué: A2 Chiasso -> St-Gothard Tunnel Tunnel de Grancia Situation: trafic perturbé Raison: accident Gestion du t",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Stau Ursache: Bauarbeiten | Révoqué: A2 Bâle -> Lucerne entre Echangeur Echangeur de Hagnau et Tunnel Tunnel Schweizerhalle Situation: bouchon Raison: travaux de construction | Revocato: A2 Basel -> L",
-      "direction": "both",
-      "severity": "high",
       "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
@@ -93,6 +73,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 18.12.2026)",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": 0.15,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 17.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -100,26 +90,6 @@
       "queue_km": 0.1,
       "is_tunnel": false,
       "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW Verkehrsführung: Fahrstreifen blockiert auf einen Fahrstreifen verengt | Révoqué: A2 Lucerne -> Bâle entre Echangeur Echangeur de Hagnau et Ech",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 17.12.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 1.0,
-      "is_tunnel": false,
-      "night_only": true
     },
     {
       "road": "A2",
@@ -353,16 +323,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 28.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -439,16 +399,6 @@
       "delay_min": null,
       "queue_km": 0.8,
       "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Unterhaltsarbeiten (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
       "night_only": false
     }
   ],
@@ -465,26 +415,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: rechter Fahrstreifen gesperrt | Révoqué: A2 Chiasso -> St-Gothard Tunnel Tunnel de Grancia Situation: trafic perturbé Raison: accident Gestion du t",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Stau Ursache: Bauarbeiten | Révoqué: A2 Bâle -> Lucerne entre Echangeur Echangeur de Hagnau et Tunnel Tunnel Schweizerhalle Situation: bouchon Raison: travaux de construction | Revocato: A2 Basel -> L",
-      "direction": "both",
-      "severity": "high",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 14.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -525,6 +455,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 18.12.2026)",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": 0.15,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 17.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -532,26 +472,6 @@
       "queue_km": 0.1,
       "is_tunnel": false,
       "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW Verkehrsführung: Fahrstreifen blockiert auf einen Fahrstreifen verengt | Révoqué: A2 Lucerne -> Bâle entre Echangeur Echangeur de Hagnau et Ech",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 17.12.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 1.0,
-      "is_tunnel": false,
-      "night_only": true
     },
     {
       "road": "A2",
@@ -785,16 +705,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 28.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -871,16 +781,6 @@
       "delay_min": null,
       "queue_km": 0.8,
       "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Unterhaltsarbeiten (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
       "night_only": false
     }
   ],
@@ -897,26 +797,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall Verkehrsführung: rechter Fahrstreifen gesperrt | Révoqué: A2 Chiasso -> St-Gothard Tunnel Tunnel de Grancia Situation: trafic perturbé Raison: accident Gestion du t",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Stau Ursache: Bauarbeiten | Révoqué: A2 Bâle -> Lucerne entre Echangeur Echangeur de Hagnau et Tunnel Tunnel Schweizerhalle Situation: bouchon Raison: travaux de construction | Revocato: A2 Basel -> L",
-      "direction": "both",
-      "severity": "high",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 14.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -957,6 +837,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 18.12.2026)",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": 0.15,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 17.12.2026)",
       "direction": "both",
       "severity": "medium",
@@ -964,26 +854,6 @@
       "queue_km": 0.1,
       "is_tunnel": false,
       "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug defekter LKW Verkehrsführung: Fahrstreifen blockiert auf einen Fahrstreifen verengt | Révoqué: A2 Lucerne -> Bâle entre Echangeur Echangeur de Hagnau et Ech",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Verkehrsbehinderung (ab 17.12.2026)",
-      "direction": "both",
-      "severity": "medium",
-      "delay_min": null,
-      "queue_km": 1.0,
-      "is_tunnel": false,
-      "night_only": true
     },
     {
       "road": "A2",
@@ -1217,16 +1087,6 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": 0.15,
-      "is_tunnel": false,
-      "night_only": true
-    },
-    {
-      "road": "A2",
       "description": "Verkehrsbehinderung (ab 28.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -1303,16 +1163,6 @@
       "delay_min": null,
       "queue_km": 0.8,
       "is_tunnel": false,
-      "night_only": false
-    },
-    {
-      "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Unterhaltsarbeiten (ab 18.12.2026)",
-      "direction": "both",
-      "severity": "info",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
       "night_only": false
     }
   ]
