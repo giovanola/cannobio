@@ -1,23 +1,25 @@
 {
-  "updated": "2026-12-19T01:50:00.889295+00:00",
+  "updated": "2026-12-19T07:02:34.065284+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 35,
-  "tunnel_incidents": 0,
+  "total_incidents": 39,
+  "tunnel_incidents": 1,
   "tunnel": {
-    "status": "clear",
+    "status": "critical",
     "north": {
-      "severity": "clear",
+      "severity": "medium",
       "delay_min": null,
       "queue_m": null,
       "wait_min": null,
-      "text": null
+      "text": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: ",
+      "queue_km": 3.0
     },
     "south": {
-      "severity": "clear",
+      "severity": "medium",
       "delay_min": null,
       "queue_m": null,
       "wait_min": null,
-      "text": null
+      "text": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: ",
+      "queue_km": 3.0
     }
   },
   "incidents_north": [
@@ -33,23 +35,33 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "description": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: A2 Chiasso <-> S. Gottardo Galleria Galleria San G",
       "direction": "both",
-      "severity": "medium",
+      "severity": "critical",
       "delay_min": null,
-      "queue_km": 1.45,
-      "is_tunnel": false,
-      "night_only": true
+      "queue_km": null,
+      "is_tunnel": true,
+      "night_only": false
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.08.2023)",
-      "direction": "both",
-      "severity": "medium",
+      "description": "Einfahrt gesperrt | Libéré: A2 Lucerne -> St-Gothard Jonction autoroutière Göschenen Situation: entrée fermée | Approvato: A2 Luzern -> S. Gottardo Svincolo autostradale Göschenen Situazione: raccordo",
+      "direction": "north",
+      "severity": "critical",
       "delay_min": null,
-      "queue_km": 0.2,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation: bouchon longueur [km] 3.0 Raiso",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": 3.0,
+      "is_tunnel": false,
+      "night_only": false
     },
     {
       "road": "A2",
@@ -153,6 +165,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 1.45,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 07.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -238,6 +260,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 1.3,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.08.2023)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": true
     },
@@ -385,23 +417,23 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "description": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: A2 Chiasso <-> S. Gottardo Galleria Galleria San G",
       "direction": "both",
-      "severity": "medium",
+      "severity": "critical",
       "delay_min": null,
-      "queue_km": 1.45,
-      "is_tunnel": false,
-      "night_only": true
+      "queue_km": null,
+      "is_tunnel": true,
+      "night_only": false
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.08.2023)",
-      "direction": "both",
-      "severity": "medium",
+      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: bouchon longueur [km] 3.0 Raison:",
+      "direction": "south",
+      "severity": "high",
       "delay_min": null,
-      "queue_km": 0.2,
+      "queue_km": 3.0,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
     },
     {
       "road": "A2",
@@ -505,6 +537,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 1.45,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 07.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -590,6 +632,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 1.3,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.08.2023)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": true
     },
@@ -737,23 +789,43 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "description": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: A2 Chiasso <-> S. Gottardo Galleria Galleria San G",
       "direction": "both",
-      "severity": "medium",
+      "severity": "critical",
       "delay_min": null,
-      "queue_km": 1.45,
-      "is_tunnel": false,
-      "night_only": true
+      "queue_km": null,
+      "is_tunnel": true,
+      "night_only": false
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung (ab 14.08.2023)",
-      "direction": "both",
-      "severity": "medium",
+      "description": "Einfahrt gesperrt | Libéré: A2 Lucerne -> St-Gothard Jonction autoroutière Göschenen Situation: entrée fermée | Approvato: A2 Luzern -> S. Gottardo Svincolo autostradale Göschenen Situazione: raccordo",
+      "direction": "north",
+      "severity": "critical",
       "delay_min": null,
-      "queue_km": 0.2,
+      "queue_km": null,
       "is_tunnel": false,
-      "night_only": true
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: bouchon longueur [km] 3.0 Raison:",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": 3.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation: bouchon longueur [km] 3.0 Raiso",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": 3.0,
+      "is_tunnel": false,
+      "night_only": false
     },
     {
       "road": "A2",
@@ -857,6 +929,16 @@
     },
     {
       "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.12.2026)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 1.45,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
       "description": "Verkehrsbehinderung (ab 07.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -942,6 +1024,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 1.3,
+      "is_tunnel": false,
+      "night_only": true
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung (ab 14.08.2023)",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": 0.2,
       "is_tunnel": false,
       "night_only": true
     },
