@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-19T07:02:34.065284+00:00",
+  "updated": "2026-12-19T13:04:38.090472+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 39,
-  "tunnel_incidents": 1,
+  "total_incidents": 45,
+  "tunnel_incidents": 2,
   "tunnel": {
     "status": "critical",
     "north": {
-      "severity": "medium",
-      "delay_min": null,
+      "severity": "high",
+      "delay_min": 50,
       "queue_m": null,
       "wait_min": null,
-      "text": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: ",
-      "queue_km": 3.0
+      "text": "Strecke gesperrt Ursache: Pannenfahrzeug defekter LKW | Libéré: A2 Chiasso -> St-Gothard Tunnel Tunnel du St-Gothard Situation: fermé Raison: véhicule",
+      "queue_km": 5.0
     },
     "south": {
       "severity": "medium",
       "delay_min": null,
       "queue_m": null,
       "wait_min": null,
-      "text": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: ",
-      "queue_km": 3.0
+      "text": "Strecke gesperrt Ursache: Pannenfahrzeug defekter LKW | Libéré: A2 Chiasso -> St-Gothard Tunnel Tunnel du St-Gothard Situation: fermé Raison: véhicule",
+      "queue_km": 2.0
     }
   },
   "incidents_north": [
@@ -35,16 +35,6 @@
     },
     {
       "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: A2 Chiasso <-> S. Gottardo Galleria Galleria San G",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Einfahrt gesperrt | Libéré: A2 Lucerne -> St-Gothard Jonction autoroutière Göschenen Situation: entrée fermée | Approvato: A2 Luzern -> S. Gottardo Svincolo autostradale Göschenen Situazione: raccordo",
       "direction": "north",
       "severity": "critical",
@@ -55,11 +45,81 @@
     },
     {
       "road": "A2",
-      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation: bouchon longueur [km] 3.0 Raiso",
+      "description": "Einfahrt gesperrt | Libéré: A2 Lucerne -> St-Gothard Jonction autoroutière Wassen Situation: entrée fermée | Approvato: A2 Luzern -> S. Gottardo Svincolo autostradale Wassen Situazione: raccordo autos",
+      "direction": "both",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Strecke gesperrt Ursache: Pannenfahrzeug defekter LKW | Libéré: A2 Chiasso -> St-Gothard Tunnel Tunnel du St-Gothard Situation: fermé Raison: véhicule en panne poids lourd en panne | Approvato: A2 Chi",
+      "direction": "both",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": true,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Verkehrsüberlastung Zusatz 1: es ist mit grossem Zeitverlust zu rechnen | Libéré: H2 Flüelen -> Göschenen entre Localité Erstfeld et Jonction autoroutière Göschenen Situat",
       "direction": "north",
       "severity": "high",
       "delay_min": null,
-      "queue_km": 3.0,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust | Libéré: A2 Lucerne -> Bâle entre Tunnel Tunnel Schweizerhalle et Jonction autoroutière Bâle-Badischer Bahnhof Situation: trafic ",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Egerkingen et Echangeur Echangeur de Härkingen Situation: bouchon Raison: surcharge de trafic | Approvato: A2",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Breite Situation: trafic en accordéon Raison: surcharge de",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 5.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 50 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Amsteg et Jonction autoroutière Göschenen Situation:",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 50,
+      "queue_km": 5.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: vorausgegangener Unfall | Révoqué: A2 Bâle -> Lucerne entre Tunnel Tunnel d'Arisdorf et Tunnel Tunnel de Ebenrain Situation: trafic en accordéon Raison: accident précédent ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -417,7 +477,17 @@
     },
     {
       "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: A2 Chiasso <-> S. Gottardo Galleria Galleria San G",
+      "description": "Einfahrt gesperrt | Libéré: A2 Lucerne -> St-Gothard Jonction autoroutière Wassen Situation: entrée fermée | Approvato: A2 Luzern -> S. Gottardo Svincolo autostradale Wassen Situazione: raccordo autos",
+      "direction": "both",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Strecke gesperrt Ursache: Pannenfahrzeug defekter LKW | Libéré: A2 Chiasso -> St-Gothard Tunnel Tunnel du St-Gothard Situation: fermé Raison: véhicule en panne poids lourd en panne | Approvato: A2 Chi",
       "direction": "both",
       "severity": "critical",
       "delay_min": null,
@@ -427,11 +497,51 @@
     },
     {
       "road": "A2",
-      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: bouchon longueur [km] 3.0 Raison:",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust | Libéré: A2 Lucerne -> Bâle entre Tunnel Tunnel Schweizerhalle et Jonction autoroutière Bâle-Badischer Bahnhof Situation: trafic ",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Jonction autoroutière Airolo Situation: bouchon longueur [km] 2.0 Raison: surc",
       "direction": "south",
       "severity": "high",
       "delay_min": null,
-      "queue_km": 3.0,
+      "queue_km": 2.0,
+      "is_tunnel": true,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Egerkingen et Echangeur Echangeur de Härkingen Situation: bouchon Raison: surcharge de trafic | Approvato: A2",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Breite Situation: trafic en accordéon Raison: surcharge de",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: vorausgegangener Unfall | Révoqué: A2 Bâle -> Lucerne entre Tunnel Tunnel d'Arisdorf et Tunnel Tunnel de Ebenrain Situation: trafic en accordéon Raison: accident précédent ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -789,16 +899,6 @@
     },
     {
       "road": "A2",
-      "description": "Tunnel gesperrt Ursache: Unfall | Libéré: A2 Chiasso <-> St-Gothard Tunnel Tunnel du St-Gothard Situation: tunnel fermé Raison: accident | Approvato: A2 Chiasso <-> S. Gottardo Galleria Galleria San G",
-      "direction": "both",
-      "severity": "critical",
-      "delay_min": null,
-      "queue_km": null,
-      "is_tunnel": true,
-      "night_only": false
-    },
-    {
-      "road": "A2",
       "description": "Einfahrt gesperrt | Libéré: A2 Lucerne -> St-Gothard Jonction autoroutière Göschenen Situation: entrée fermée | Approvato: A2 Luzern -> S. Gottardo Svincolo autostradale Göschenen Situazione: raccordo",
       "direction": "north",
       "severity": "critical",
@@ -809,21 +909,91 @@
     },
     {
       "road": "A2",
-      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: bouchon longueur [km] 3.0 Raison:",
-      "direction": "south",
-      "severity": "high",
+      "description": "Einfahrt gesperrt | Libéré: A2 Lucerne -> St-Gothard Jonction autoroutière Wassen Situation: entrée fermée | Approvato: A2 Luzern -> S. Gottardo Svincolo autostradale Wassen Situazione: raccordo autos",
+      "direction": "both",
+      "severity": "critical",
       "delay_min": null,
-      "queue_km": 3.0,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
     {
       "road": "A2",
-      "description": "Stau Länge [km] 3.0 Ursache: vorausgegangener Unfall | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation: bouchon longueur [km] 3.0 Raiso",
+      "description": "Strecke gesperrt Ursache: Pannenfahrzeug defekter LKW | Libéré: A2 Chiasso -> St-Gothard Tunnel Tunnel du St-Gothard Situation: fermé Raison: véhicule en panne poids lourd en panne | Approvato: A2 Chi",
+      "direction": "both",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": true,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Verkehrsüberlastung Zusatz 1: es ist mit grossem Zeitverlust zu rechnen | Libéré: H2 Flüelen -> Göschenen entre Localité Erstfeld et Jonction autoroutière Göschenen Situat",
       "direction": "north",
       "severity": "high",
       "delay_min": null,
-      "queue_km": 3.0,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust | Libéré: A2 Lucerne -> Bâle entre Tunnel Tunnel Schweizerhalle et Jonction autoroutière Bâle-Badischer Bahnhof Situation: trafic ",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Jonction autoroutière Airolo Situation: bouchon longueur [km] 2.0 Raison: surc",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": 2.0,
+      "is_tunnel": true,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Egerkingen et Echangeur Echangeur de Härkingen Situation: bouchon Raison: surcharge de trafic | Approvato: A2",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Breite Situation: trafic en accordéon Raison: surcharge de",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 5.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 50 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Amsteg et Jonction autoroutière Göschenen Situation:",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 50,
+      "queue_km": 5.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "stockender Verkehr Ursache: vorausgegangener Unfall | Révoqué: A2 Bâle -> Lucerne entre Tunnel Tunnel d'Arisdorf et Tunnel Tunnel de Ebenrain Situation: trafic en accordéon Raison: accident précédent ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
