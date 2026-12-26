@@ -1,16 +1,17 @@
 {
-  "updated": "2026-12-26T03:21:03.221616+00:00",
+  "updated": "2026-12-26T10:21:15.021151+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 27,
+  "total_incidents": 29,
   "tunnel_incidents": 0,
   "tunnel": {
     "status": "clear",
     "north": {
-      "severity": "clear",
-      "delay_min": null,
+      "severity": "high",
+      "delay_min": 30,
       "queue_m": null,
       "wait_min": null,
-      "text": null
+      "text": null,
+      "queue_km": 2.0
     },
     "south": {
       "severity": "clear",
@@ -21,6 +22,26 @@
     }
   },
   "incidents_north": [
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation:",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": 2.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 Zusatz 2: mehrfach kurzfristige Sperrungen | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Sissach et Echangeur Echangeur",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 30,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
     {
       "road": "A2",
       "description": "Ein- und Ausfahrt gesperrt (ab 04.02.2027)",
@@ -565,6 +586,26 @@
     }
   ],
   "incidents_all": [
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation:",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": 2.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 Zusatz 2: mehrfach kurzfristige Sperrungen | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Sissach et Echangeur Echangeur",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 30,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
     {
       "road": "A2",
       "description": "Ein- und Ausfahrt gesperrt (ab 04.02.2027)",
