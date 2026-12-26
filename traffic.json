@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-26T10:21:15.021151+00:00",
+  "updated": "2026-12-26T16:30:00.464178+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 29,
+  "total_incidents": 35,
   "tunnel_incidents": 0,
   "tunnel": {
     "status": "clear",
     "north": {
       "severity": "high",
-      "delay_min": 30,
+      "delay_min": 45,
       "queue_m": null,
       "wait_min": null,
       "text": null,
-      "queue_km": 2.0
+      "queue_km": 3.0
     },
     "south": {
       "severity": "clear",
@@ -24,20 +24,80 @@
   "incidents_north": [
     {
       "road": "A2",
-      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation:",
-      "direction": "north",
-      "severity": "high",
-      "delay_min": 20,
-      "queue_km": 2.0,
+      "description": "Einfahrt gesperrt | Révoqué: A2 Lucerne -> St-Gothard Jonction autoroutière Wassen Situation: entrée fermée | Revocato: A2 Luzern -> S. Gottardo Svincolo autostradale Wassen Situazione: raccordo autos",
+      "direction": "both",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
     {
       "road": "A2",
-      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 Zusatz 2: mehrfach kurzfristige Sperrungen | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Sissach et Echangeur Echangeur",
+      "description": "Einfahrt gesperrt | Révoqué: A2 Lucerne -> St-Gothard Jonction autoroutière Göschenen Situation: entrée fermée | Revocato: A2 Luzern -> S. Gottardo Svincolo autostradale Göschenen Situazione: raccordo",
+      "direction": "north",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 3.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation:",
       "direction": "north",
       "severity": "high",
       "delay_min": 30,
+      "queue_km": 3.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Verkehrsüberlastung Zusatz 1: es ist mit grossem Zeitverlust zu rechnen",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Diegten et Echangeur Echangeur de Härkingen Situation: bouchon Raison: s",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau in der Ausfahrt Ursache: Verkehrsüberlastung | Révoqué: A2 Bâle -> Lucerne Jonction autoroutière Egerkingen Situation: bouchon dans la sortie Raison: surcharge de trafic | Revocato: A2 Basel -> L",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Unfall Verkehrsführung: Fahrbahnverengung Zusatz 1: Zeitverlust Anz. [min] 45 | Libéré: A2 St-Gothard -> Lucerne entre Jonction autoroutière Stans-Nord et Tunnel Tunnel Spier Situation: ",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 45,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung in der Einfahrt Ursache: Pannenfahrzeug | Révoqué: A2 Lucerne -> Bâle Jonction autoroutière Pratteln Situation: trafic perturbé dans l'entrée Raison: véhicule en panne | Revocato: ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
       "night_only": false
@@ -316,6 +376,46 @@
   "incidents_south": [
     {
       "road": "A2",
+      "description": "Einfahrt gesperrt | Révoqué: A2 Lucerne -> St-Gothard Jonction autoroutière Wassen Situation: entrée fermée | Revocato: A2 Luzern -> S. Gottardo Svincolo autostradale Wassen Situazione: raccordo autos",
+      "direction": "both",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Diegten et Echangeur Echangeur de Härkingen Situation: bouchon Raison: s",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau in der Ausfahrt Ursache: Verkehrsüberlastung | Révoqué: A2 Bâle -> Lucerne Jonction autoroutière Egerkingen Situation: bouchon dans la sortie Raison: surcharge de trafic | Revocato: A2 Basel -> L",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung in der Einfahrt Ursache: Pannenfahrzeug | Révoqué: A2 Lucerne -> Bâle Jonction autoroutière Pratteln Situation: trafic perturbé dans l'entrée Raison: véhicule en panne | Revocato: ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
       "description": "Ein- und Ausfahrt gesperrt (ab 04.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -588,20 +688,80 @@
   "incidents_all": [
     {
       "road": "A2",
-      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation:",
-      "direction": "north",
-      "severity": "high",
-      "delay_min": 20,
-      "queue_km": 2.0,
+      "description": "Einfahrt gesperrt | Révoqué: A2 Lucerne -> St-Gothard Jonction autoroutière Wassen Situation: entrée fermée | Revocato: A2 Luzern -> S. Gottardo Svincolo autostradale Wassen Situazione: raccordo autos",
+      "direction": "both",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
     {
       "road": "A2",
-      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 Zusatz 2: mehrfach kurzfristige Sperrungen | Libéré: A2 Bâle -> Lucerne entre Jonction autoroutière Sissach et Echangeur Echangeur",
+      "description": "Einfahrt gesperrt | Révoqué: A2 Lucerne -> St-Gothard Jonction autoroutière Göschenen Situation: entrée fermée | Revocato: A2 Luzern -> S. Gottardo Svincolo autostradale Göschenen Situazione: raccordo",
+      "direction": "north",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 3.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 | Libéré: A2 Lucerne -> St-Gothard entre Jonction autoroutière Wassen et Jonction autoroutière Göschenen Situation:",
       "direction": "north",
       "severity": "high",
       "delay_min": 30,
+      "queue_km": 3.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung Ursache: Verkehrsüberlastung Zusatz 1: es ist mit grossem Zeitverlust zu rechnen",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Diegten et Echangeur Echangeur de Härkingen Situation: bouchon Raison: s",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau in der Ausfahrt Ursache: Verkehrsüberlastung | Révoqué: A2 Bâle -> Lucerne Jonction autoroutière Egerkingen Situation: bouchon dans la sortie Raison: surcharge de trafic | Revocato: A2 Basel -> L",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Unfall Verkehrsführung: Fahrbahnverengung Zusatz 1: Zeitverlust Anz. [min] 45 | Libéré: A2 St-Gothard -> Lucerne entre Jonction autoroutière Stans-Nord et Tunnel Tunnel Spier Situation: ",
+      "direction": "north",
+      "severity": "high",
+      "delay_min": 45,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Verkehrsbehinderung in der Einfahrt Ursache: Pannenfahrzeug | Révoqué: A2 Lucerne -> Bâle Jonction autoroutière Pratteln Situation: trafic perturbé dans l'entrée Raison: véhicule en panne | Revocato: ",
+      "direction": "both",
+      "severity": "medium",
+      "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
       "night_only": false
