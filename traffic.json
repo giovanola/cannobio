@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T07:14:17.181003+00:00",
+  "updated": "2026-12-28T17:50:25.338952+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 26,
+  "total_incidents": 28,
   "tunnel_incidents": 0,
   "tunnel": {
     "status": "clear",
@@ -13,14 +13,25 @@
       "text": null
     },
     "south": {
-      "severity": "clear",
-      "delay_min": null,
+      "severity": "high",
+      "delay_min": 20,
       "queue_m": null,
       "wait_min": null,
-      "text": null
+      "text": null,
+      "queue_km": 2.0
     }
   },
   "incidents_north": [
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Révoqué: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Breite Situation: bouchon Raison: surcharge de trafic | Revocato: A2 Ba",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
     {
       "road": "A2",
       "description": "Ein- und Ausfahrt gesperrt (ab 04.02.2027)",
@@ -285,6 +296,26 @@
   "incidents_south": [
     {
       "road": "A2",
+      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": 2.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Révoqué: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Breite Situation: bouchon Raison: surcharge de trafic | Revocato: A2 Ba",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
       "description": "Ein- und Ausfahrt gesperrt (ab 04.02.2027)",
       "direction": "both",
       "severity": "info",
@@ -545,6 +576,26 @@
     }
   ],
   "incidents_all": [
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 2.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": 2.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Révoqué: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Breite Situation: bouchon Raison: surcharge de trafic | Revocato: A2 Ba",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
     {
       "road": "A2",
       "description": "Ein- und Ausfahrt gesperrt (ab 04.02.2027)",
