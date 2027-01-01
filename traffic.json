@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T04:04:18.898784+00:00",
+  "updated": "2027-01-01T12:38:37.904914+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 29,
+  "total_incidents": 32,
   "tunnel_incidents": 0,
   "tunnel": {
     "status": "clear",
@@ -13,17 +13,18 @@
       "text": null
     },
     "south": {
-      "severity": "clear",
-      "delay_min": null,
+      "severity": "high",
+      "delay_min": 30,
       "queue_m": null,
       "wait_min": null,
-      "text": null
+      "text": null,
+      "queue_km": 3.0
     }
   },
   "incidents_north": [
     {
       "road": "A2",
-      "description": "Strecke gesperrt Ursache: Unfall | Libéré: H2 Chiasso <-> Bellinzone Localité Mezzovico Situation: fermé Raison: accident | Approvato: H2 Chiasso <-> Bellinzona Luogo Mezzovico Situazione: chiusa Caus",
+      "description": "stockender Verkehr Ursache: Unfall Verkehrsführung: linker Fahrstreifen gesperrt | Libéré: A2 Lucerne -> Bâle entre Jonction autoroutière Rothenburg et Aire de service Neuenkirch, au kilomètre 85.5 Si",
       "direction": "both",
       "severity": "critical",
       "delay_min": null,
@@ -33,9 +34,9 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall | Révoqué: A2 St-Gothard -> Chiasso entre Echangeur Echangeur de Mendrisio et Aire de service Coldrerio Situation: trafic perturbé Raison: accident | Revocato: A2 S",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug Verkehrsführung: rechter Fahrstreifen gesperrt | Libéré: A2 St-Gothard -> Chiasso Tunnel Tunnel du Monte Ceneri Situation: trafic perturbé Raison: véhicule ",
       "direction": "both",
-      "severity": "medium",
+      "severity": "critical",
       "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
@@ -308,6 +309,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Gefahr Ursache: Gegenstände auf der Fahrbahn | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Sursee et Parking Inseli, Eich Situation: danger Raison: objets sur la chaussée | Revocato: A2 Ba",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
@@ -315,7 +326,7 @@
   "incidents_south": [
     {
       "road": "A2",
-      "description": "Strecke gesperrt Ursache: Unfall | Libéré: H2 Chiasso <-> Bellinzone Localité Mezzovico Situation: fermé Raison: accident | Approvato: H2 Chiasso <-> Bellinzona Luogo Mezzovico Situazione: chiusa Caus",
+      "description": "stockender Verkehr Ursache: Unfall Verkehrsführung: linker Fahrstreifen gesperrt | Libéré: A2 Lucerne -> Bâle entre Jonction autoroutière Rothenburg et Aire de service Neuenkirch, au kilomètre 85.5 Si",
       "direction": "both",
       "severity": "critical",
       "delay_min": null,
@@ -325,11 +336,31 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall | Révoqué: A2 St-Gothard -> Chiasso entre Echangeur Echangeur de Mendrisio et Aire de service Coldrerio Situation: trafic perturbé Raison: accident | Revocato: A2 S",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug Verkehrsführung: rechter Fahrstreifen gesperrt | Libéré: A2 St-Gothard -> Chiasso Tunnel Tunnel du Monte Ceneri Situation: trafic perturbé Raison: véhicule ",
       "direction": "both",
-      "severity": "medium",
+      "severity": "critical",
       "delay_min": null,
       "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Einfahrt gesperrt | Libéré: A2 Chiasso -> St-Gothard Jonction autoroutière Airolo Situation: entrée fermée | Approvato: A2 Chiasso -> S. Gottardo Svincolo autostradale Airolo Situazione: raccordo auto",
+      "direction": "south",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 3.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": 30,
+      "queue_km": 3.0,
       "is_tunnel": false,
       "night_only": false
     },
@@ -600,6 +631,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Gefahr Ursache: Gegenstände auf der Fahrbahn | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Sursee et Parking Inseli, Eich Situation: danger Raison: objets sur la chaussée | Revocato: A2 Ba",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
@@ -607,7 +648,7 @@
   "incidents_all": [
     {
       "road": "A2",
-      "description": "Strecke gesperrt Ursache: Unfall | Libéré: H2 Chiasso <-> Bellinzone Localité Mezzovico Situation: fermé Raison: accident | Approvato: H2 Chiasso <-> Bellinzona Luogo Mezzovico Situazione: chiusa Caus",
+      "description": "stockender Verkehr Ursache: Unfall Verkehrsführung: linker Fahrstreifen gesperrt | Libéré: A2 Lucerne -> Bâle entre Jonction autoroutière Rothenburg et Aire de service Neuenkirch, au kilomètre 85.5 Si",
       "direction": "both",
       "severity": "critical",
       "delay_min": null,
@@ -617,11 +658,31 @@
     },
     {
       "road": "A2",
-      "description": "Verkehrsbehinderung Ursache: Unfall | Révoqué: A2 St-Gothard -> Chiasso entre Echangeur Echangeur de Mendrisio et Aire de service Coldrerio Situation: trafic perturbé Raison: accident | Revocato: A2 S",
+      "description": "Verkehrsbehinderung Ursache: Pannenfahrzeug Verkehrsführung: rechter Fahrstreifen gesperrt | Libéré: A2 St-Gothard -> Chiasso Tunnel Tunnel du Monte Ceneri Situation: trafic perturbé Raison: véhicule ",
       "direction": "both",
-      "severity": "medium",
+      "severity": "critical",
       "delay_min": null,
       "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Einfahrt gesperrt | Libéré: A2 Chiasso -> St-Gothard Jonction autoroutière Airolo Situation: entrée fermée | Approvato: A2 Chiasso -> S. Gottardo Svincolo autostradale Airolo Situazione: raccordo auto",
+      "direction": "south",
+      "severity": "critical",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 3.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "direction": "south",
+      "severity": "high",
+      "delay_min": 30,
+      "queue_km": 3.0,
       "is_tunnel": false,
       "night_only": false
     },
@@ -892,6 +953,16 @@
       "severity": "info",
       "delay_min": null,
       "queue_km": 0.1,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Gefahr Ursache: Gegenstände auf der Fahrbahn | Révoqué: A2 Bâle -> Lucerne entre Jonction autoroutière Sursee et Parking Inseli, Eich Situation: danger Raison: objets sur la chaussée | Revocato: A2 Ba",
+      "direction": "both",
+      "severity": "info",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     }
