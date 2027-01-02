@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-02T08:13:59.314537+00:00",
+  "updated": "2027-01-02T15:20:09.635510+00:00",
   "source": "ASTRA / opentransportdata.swiss · DATEX II · A2 Gotthard",
-  "total_incidents": 31,
+  "total_incidents": 34,
   "tunnel_incidents": 0,
   "tunnel": {
     "status": "clear",
@@ -13,20 +13,40 @@
       "text": null
     },
     "south": {
-      "severity": "medium",
-      "delay_min": 10,
+      "severity": "high",
+      "delay_min": 110,
       "queue_m": null,
       "wait_min": null,
       "text": null,
-      "queue_km": 1.0
+      "queue_km": 11.0
     }
   },
   "incidents_north": [
     {
       "road": "A2",
-      "description": "Strecke gesperrt für LKW Ursache: Schneefall ausgenommen Fahrzeuge mit Allradantrieb | Libéré: A13 Bellinzone <-> Coire entre Jonction autoroutière Thusis-Sud et Echangeur Echangeur de Bellinzone-Nord",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Wettstein Situation: trafic en accordéon Raison: surcharge",
       "direction": "both",
-      "severity": "critical",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A13 Bellinzone -> Coire entre Jonction autoroutière Pian San Giacomo et Jonction autoroutière Medels Situation: bouchon ",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Libéré: A2 Lucerne -> Bâle entre Tunnel Tunnel Schweizerhalle et Jonction autoroutière Bâle-Badischer Bahnhof Situation: bouchon Raison: surcharge de trafic | Appro",
+      "direction": "both",
+      "severity": "high",
       "delay_min": null,
       "queue_km": null,
       "is_tunnel": false,
@@ -326,8 +346,8 @@
   "incidents_south": [
     {
       "road": "A2",
-      "description": "Strecke gesperrt für LKW Ursache: Schneefall ausgenommen Fahrzeuge mit Allradantrieb | Libéré: A13 Bellinzone <-> Coire entre Jonction autoroutière Thusis-Sud et Echangeur Echangeur de Bellinzone-Nord",
-      "direction": "both",
+      "description": "Einfahrt gesperrt | Libéré: A2 Chiasso -> St-Gothard Jonction autoroutière Airolo Situation: entrée fermée | Approvato: A2 Chiasso -> S. Gottardo Svincolo autostradale Airolo Situazione: raccordo auto",
+      "direction": "south",
       "severity": "critical",
       "delay_min": null,
       "queue_km": null,
@@ -336,11 +356,41 @@
     },
     {
       "road": "A2",
-      "description": "Stau Länge [km] 1.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 10 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Wettstein Situation: trafic en accordéon Raison: surcharge",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A13 Bellinzone -> Coire entre Jonction autoroutière Pian San Giacomo et Jonction autoroutière Medels Situation: bouchon ",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 11.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 110 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Biasca et Parking Aire de dosage Airolo Situation:",
       "direction": "south",
       "severity": "high",
-      "delay_min": 10,
-      "queue_km": 1.0,
+      "delay_min": 110,
+      "queue_km": 11.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Libéré: A2 Lucerne -> Bâle entre Tunnel Tunnel Schweizerhalle et Jonction autoroutière Bâle-Badischer Bahnhof Situation: bouchon Raison: surcharge de trafic | Appro",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
@@ -638,8 +688,8 @@
   "incidents_all": [
     {
       "road": "A2",
-      "description": "Strecke gesperrt für LKW Ursache: Schneefall ausgenommen Fahrzeuge mit Allradantrieb | Libéré: A13 Bellinzone <-> Coire entre Jonction autoroutière Thusis-Sud et Echangeur Echangeur de Bellinzone-Nord",
-      "direction": "both",
+      "description": "Einfahrt gesperrt | Libéré: A2 Chiasso -> St-Gothard Jonction autoroutière Airolo Situation: entrée fermée | Approvato: A2 Chiasso -> S. Gottardo Svincolo autostradale Airolo Situazione: raccordo auto",
+      "direction": "south",
       "severity": "critical",
       "delay_min": null,
       "queue_km": null,
@@ -648,11 +698,41 @@
     },
     {
       "road": "A2",
-      "description": "Stau Länge [km] 1.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 10 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Quinto et Parking Aire de dosage Airolo Situation: b",
+      "description": "stockender Verkehr Ursache: Verkehrsüberlastung | Libéré: A2 Bâle -> Lucerne entre Echangeur Echangeur de Wiese et Jonction autoroutière Bâle-Wettstein Situation: trafic en accordéon Raison: surcharge",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 20 | Libéré: A13 Bellinzone -> Coire entre Jonction autoroutière Pian San Giacomo et Jonction autoroutière Medels Situation: bouchon ",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": 20,
+      "queue_km": null,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Länge [km] 11.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 110 | Libéré: A2 Chiasso -> St-Gothard entre Jonction autoroutière Biasca et Parking Aire de dosage Airolo Situation:",
       "direction": "south",
       "severity": "high",
-      "delay_min": 10,
-      "queue_km": 1.0,
+      "delay_min": 110,
+      "queue_km": 11.0,
+      "is_tunnel": false,
+      "night_only": false
+    },
+    {
+      "road": "A2",
+      "description": "Stau Ursache: Verkehrsüberlastung | Libéré: A2 Lucerne -> Bâle entre Tunnel Tunnel Schweizerhalle et Jonction autoroutière Bâle-Badischer Bahnhof Situation: bouchon Raison: surcharge de trafic | Appro",
+      "direction": "both",
+      "severity": "high",
+      "delay_min": null,
+      "queue_km": null,
       "is_tunnel": false,
       "night_only": false
     },
